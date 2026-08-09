@@ -16,9 +16,9 @@ A simple Java console-based application for managing core banking operations.
 - Exception Handling
 
 ## 🚀 How to Run
-1. Clone the repository
-2. Compile: `javac *.java`
-3. Run: `java Main`
+1.  Clone the repository
+2.  Compile: `javac *.java`
+3.  Run: `java Main`
 
 ## 👩‍💻 Author
 @rnivetha2006
